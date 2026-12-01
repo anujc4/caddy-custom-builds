@@ -7,6 +7,7 @@ on:
   push:
     branches: main
     paths:
+      - caddy-cloudflare/Dockerfile
       - caddy-geoblock-crowdsec/Dockerfile
       - caddy-geoblock-ip-crowdsec/Dockerfile
       - .github/workflows/build.yml
@@ -54,6 +55,8 @@ jobs:
     strategy:
       matrix:
         include:
+          - name: caddy-cloudflare
+            description: "Caddy Docker hardened build with the Cloudflare DNS module"
           - name: caddy-geoblock-crowdsec
             description: "Caddy Docker hardened build with Cloudflare DNS, CrowdSec Bouncer, GeoBlock, and rate limit modules"
           - name: caddy-geoblock-ip-crowdsec

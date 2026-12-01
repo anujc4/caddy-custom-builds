@@ -16,6 +16,16 @@ updates:
     commit-message:
       prefix: "ci"
 
+  # Docker - Dockerfile in caddy-cloudflare
+  - package-ecosystem: "docker"
+    directory: "/caddy-cloudflare"
+    registries:
+      - dhi
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore"
+
   # Docker - Dockerfile in caddy-geoblock-crowdsec
   - package-ecosystem: "docker"
     directory: "/caddy-geoblock-crowdsec"

@@ -4,6 +4,20 @@ Custom [Caddy](https://caddyserver.com) Docker images with additional modules, b
 
 ## Available Builds
 
+### caddy-cloudflare
+
+Caddy with the DNS module only, for wildcard certificates on private hosts:
+
+- [caddy-dns/cloudflare](https://github.com/caddy-dns/cloudflare) - Cloudflare DNS provider
+
+**Platforms:** `linux/amd64`, `linux/arm64`
+
+**Pull:**
+
+```bash
+docker pull anujchandra/caddy-cloudflare:latest
+```
+
 ### caddy-geoblock-crowdsec
 
 Caddy with security and DNS modules:
@@ -23,7 +37,7 @@ docker pull anujchandra/caddy-geoblock-crowdsec:latest
 
 ## Versioning
 
-Every CI run bumps the patch version, pushes a `vX.Y.Z` git tag, and publishes both images tagged `X.Y.Z`, `latest`, and the commit SHA.
+Every CI run bumps the patch version, pushes a `vX.Y.Z` git tag, and publishes all images tagged `X.Y.Z`, `latest`, and the commit SHA.
 
 ## License
 
